@@ -824,6 +824,14 @@ void *GetWindowHandle(void)
     return handle;
 }
 
+// Get glfw handle for context splitting
+GLFWwindow* GetGLFWWindowHandle(void)
+{
+
+	return platform.handle;
+
+}
+
 // Get number of monitors
 int GetMonitorCount(void)
 {
